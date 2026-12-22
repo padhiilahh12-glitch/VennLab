@@ -1,0 +1,37 @@
+:root{--navy:#17365d;--blue:#2563eb;--teal:#0d9488;--bg:#edf3f9;--ink:#1e293b}
+*{box-sizing:border-box}
+body{margin:0;padding:24px;font:16px 'Segoe UI',sans-serif;color:var(--ink);background:linear-gradient(135deg,#eef6ff,#eefcf8)}
+.container{max-width:950px;margin:auto}
+header,.panel{background:#ffffffdf;border:1px solid #dbe5ef;border-radius:16px;padding:24px;margin-bottom:18px;box-shadow:0 8px 24px #1e3a5f12}
+h1,h2{color:var(--navy)}
+h1{margin:0 0 8px}
+h2{font-size:20px;margin-top:0}
+.hint,.meta-info{color:#64748b}
+.input-grid{display:flex;flex-direction:column;gap:14px;margin-top:10px}
+label{font-weight:700;color:var(--navy);display:flex;flex-direction:column;gap:6px}
+input{width:100%;padding:11px;border:1px solid #b8c8da;border-radius:8px;font-size:15px}
+.actions,.operations{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+button{border:0;border-radius:8px;padding:11px 16px;background:var(--navy);color:white;font-weight:700;cursor:pointer;transition:.2s transform,.2s box-shadow,.2s background}
+button:hover:not(:disabled){transform:translateY(-2px);box-shadow:0 6px 14px #17365d38;background:#254b7d}
+button:disabled{cursor:not-allowed;opacity:.7}
+.secondary{background:#64748b}
+.operations button{flex:1;min-width:125px}
+.operations small{font-weight:400}
+.result{animation:show .35s ease}
+.message{min-height:20px;font-weight:600;margin-top:10px}
+.error{color:#b91c1c}
+.warning{color:#b45309}
+.legend{font-size:13px;margin:16px 0}
+.a-dot,.i-dot,.b-dot{display:inline-block;width:11px;height:11px;border-radius:50%;margin:0 4px 0 12px}
+.a-dot{background:#2563eb}
+.i-dot{background:#7c3aed}
+.b-dot{background:#0d9488}
+canvas{max-width:100%;height:auto;border:1px solid #d7e0ea;border-radius:10px;background:#fff}
+.quiz-options{display:grid;gap:9px;max-width:580px;margin-top:12px}
+.quiz-options .option{text-align:left;background:#e8f0fb;color:#19375d;display:block;width:100%;padding:12px;border-radius:8px;border:1px solid #cbd5e1;cursor:pointer}
+.quiz-options .option.correct{background:#15803d !important;color:white !important;border-color:#15803d}
+.quiz-options .option.wrong{background:#b91c1c !important;color:white !important;border-color:#b91c1c}
+.history{color:#475569;font-size:14px;margin-top:15px}
+@keyframes show{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:650px){body{padding:12px}.panel,header{padding:18px}.operations button{min-width:calc(50% - 8px)}}
+@media print{body{background:#fff;padding:0}.panel,header{box-shadow:none}.actions,.operations,.quiz{display:none}}

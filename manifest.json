@@ -1,0 +1,16 @@
+{
+  "name": "VennLab - Simulator Himpunan",
+  "short_name": "VennLab",
+  "start_url": "./VennLab.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#6366f1",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
