@@ -1,4 +1,4 @@
-# Simulator Teori Himpunan — Pra UAS Matematika Diskrit
+# VennLab — Visualisasi Operasi Himpunan
 
 ## Menjalankan aplikasi
 Buka `index.html` langsung di browser modern. Tidak memerlukan instalasi atau internet.
@@ -16,7 +16,6 @@ Buka `index.html` langsung di browser modern. Tidak memerlukan instalasi atau in
 - `js/app.js`: validasi, operasi himpunan, dan Diagram Venn.
 - `js/quiz.js`: quiz dan penyimpanan riwayat nilai.
 - `locales/`: berkas teks terjemahan.
-- `assets/`: aset tambahan.
 
 ## Catatan
 Input anggota diperlakukan sebagai teks (contoh angka atau huruf sederhana). Duplikasi dihapus otomatis. Komplemen dihitung relatif terhadap U.
